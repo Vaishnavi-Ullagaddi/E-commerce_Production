@@ -1,0 +1,9 @@
+let userschema = new mongoose.Schema({
+  email: { type: String, required: true },
+  username: { type: String, required: true },
+  password: { type: String, required: true },
+});
+
+//create model
+const finalusers = mongoose.model("users", userschema);
+module.exports = finalusers;
